@@ -1,3 +1,5 @@
+<div style="background-color:#F5F5DC; padding:20px; border-radius:10px;">
+
 # Hi there 👋
 
 I'm **Stn-au**
@@ -31,5 +33,7 @@ I'm **Stn-au**
 (You can add later: LinkedIn / Portfolio / Email)
 
 ---
+
+</div>
 
 ⭐ *Thanks for visiting my profile!*
